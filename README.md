@@ -4,7 +4,7 @@ A full-stack web application for team project and task management with role-base
 
 ## Live Demo
 
-**Deployed on Railway:** [https://teamtaskmanager-production.up.railway.app](https://teamtaskmanager-production.up.railway.app)
+**Deployed on Railway:**
 
 ## Features
 
