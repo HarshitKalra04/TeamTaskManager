@@ -15,8 +15,9 @@ dist/
 build/
 
 # Prisma
-prisma/migrations/*/
-!prisma/migrations/migration_lock.toml
+# Keep migrations in version control for deploy
+# prisma/migrations/*/
+# !prisma/migrations/migration_lock.toml
 
 # OS
 .DS_Store
