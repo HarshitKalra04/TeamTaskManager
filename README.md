@@ -2,10 +2,6 @@
 
 A full-stack web application for team project and task management with role-based access control.
 
-## Live Demo
-
-**Deployed on Railway:**
-
 ## Features
 
 - **Authentication**: Secure signup/login with JWT tokens
@@ -42,15 +38,15 @@ Project ──┬──< ProjectMember
 
 ### 1. Clone & Install
 ```bash
-git clone <repo-url>
-cd teamtaskmanager
+git clone https://github.com/HarshitKalra04/TeamTaskManager.git
+cd TeamTaskManager
 npm install
 cd backend && npm install
 cd ../frontend && npm install
 ```
 
 ### 2. Environment Variables
-Create `backend/.env`:
+Copy `backend/.env.example` to `backend/.env` and fill in your values:
 ```
 DATABASE_URL="postgresql://user:password@localhost:5432/teamtaskmanager"
 JWT_SECRET="your-secret-key"
@@ -120,14 +116,13 @@ The backend serves the built frontend at `http://localhost:5001`.
 | Delete Task | Task Creator / Project Admin |
 | Update Task Status | Assignee / Project Member |
 
-## Deployment (Railway)
+## Deploying to Railway (optional)
 
 1. Push code to GitHub
 2. Create new project in Railway, deploy from GitHub repo
 3. Add PostgreSQL plugin (Railway auto-injects `DATABASE_URL`)
 4. Add environment variable: `JWT_SECRET`
 5. Railway will run `npm run build` and `npm start` automatically
-6. Copy the live URL for submissions
 
 ## Environment Variables for Production
 
